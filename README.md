@@ -1,6 +1,6 @@
 # Hi, folks 👋
 
-This is [Volkan](https://www.linkedin.com/in/volkantokmak/)(🌋) from Berlin and currently working as a software engineer.
+This is Volkan(🌋) and currently working as a software engineer.
 
 
 <!--
